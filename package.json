@@ -14,7 +14,11 @@
     "prepublish:npm": "npm run build",
     "publish:npm": "npm publish --access public",
     "test": "jest --detectOpenHandles --coverage",
-    "test:e2e": "jest --config=jest-e2e.config.js --detectOpenHandles --coverage --runInBand"
+    "test:e2e": "jest --config=jest-e2e.config.js --detectOpenHandles --coverage --runInBand",
+    "prepublishOnly": "npm test && npm run build"
+  },
+  "publishConfig": {
+    "access": "restricted"
   },
   "author": "zegue <zegueleonel@gmail.com>",
   "license": "MIT",
